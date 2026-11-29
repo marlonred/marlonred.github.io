@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
+  <meta name="color-scheme" content="dark light">
   <meta name="description" content="Portfólio de Marlon Rodrigues: análise de sistemas, suporte técnico e infraestrutura de TI.">
   <title>Marlon Rodrigues | Análise de Sistemas e Suporte de TI</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23b4141e'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='white'%3EMR%3C/text%3E%3C/svg%3E">
@@ -26,7 +26,7 @@
         <a href="#contato">Contato</a>
       </nav>
       <div class="header-actions">
-        <button class="icon-button" id="theme-toggle" type="button" aria-label="Usar tema escuro">
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Usar tema claro">
           <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg>
           <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M19 5l-1.4 1.4M6.4 17.6 5 19"/></svg>
         </button>
@@ -38,73 +38,85 @@
   </header>
 
   <main id="conteudo" tabindex="-1">
-    <section class="hero" id="sobre" aria-labelledby="nome">
-      <div class="hero-inner">
-        <div class="profile">
+    <section class="about" id="sobre" aria-labelledby="nome">
+      <div class="window art hero">
+        <div class="window-bar">
+          <p class="pill">Presidente Prudente, SP</p>
+          <p>Inglês fluente</p>
+        </div>
+        <div class="hero-body">
+          <div class="hero-copy">
+            <h1 id="nome">Marlon Rodrigues</h1>
+            <p class="role">Análise de Sistemas, Suporte Técnico e Infraestrutura de TI</p>
+          </div>
           <img class="avatar" src="foto-perfil.webp" alt="Foto de Marlon Rodrigues" width="528" height="528">
-          <h1 id="nome">Marlon Rodrigues</h1>
-          <p class="role">Análise de Sistemas, Suporte Técnico e Infraestrutura de TI</p>
-          <p class="location">Presidente Prudente, SP</p>
-          <p class="language">Inglês fluente</p>
+        </div>
+        <div class="capsule">
+          <a class="button" href="https://www.linkedin.com/in/marlon-rodrigues-b34a77180/" target="_blank" rel="noopener noreferrer">Falar comigo no LinkedIn<span class="visually-hidden"> (abre em nova aba)</span></a>
           <!-- Ícones: Bootstrap Icons (MIT), licença em LICENCA-ICONES.txt -->
           <ul class="social-links" aria-label="Redes sociais">
-            <li><a href="https://www.linkedin.com/in/marlon-rodrigues-b34a77180/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (abre em nova aba)" title="LinkedIn"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg></a></li>
-            <li><a href="https://www.threads.com/@marlonred.rar" target="_blank" rel="noopener noreferrer" aria-label="Threads (abre em nova aba)" title="Threads"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.321 6.016c-.27-.18-1.166-.802-1.166-.802.756-1.081 1.753-1.502 3.132-1.502.975 0 1.803.327 2.394.948s.928 1.509 1.005 2.644q.492.207.905.484c1.109.745 1.719 1.86 1.719 3.137 0 2.716-2.226 5.075-6.256 5.075C4.594 16 1 13.987 1 7.994 1 2.034 4.482 0 8.044 0 9.69 0 13.55.243 15 5.036l-1.36.353C12.516 1.974 10.163 1.43 8.006 1.43c-3.565 0-5.582 2.171-5.582 6.79 0 4.143 2.254 6.343 5.63 6.343 2.777 0 4.847-1.443 4.847-3.556 0-1.438-1.208-2.127-1.27-2.127-.236 1.234-.868 3.31-3.644 3.31-1.618 0-3.013-1.118-3.013-2.582 0-2.09 1.984-2.847 3.55-2.847.586 0 1.294.04 1.663.114 0-.637-.54-1.728-1.9-1.728-1.25 0-1.566.405-1.967.868ZM8.716 8.19c-2.04 0-2.304.87-2.304 1.416 0 .878 1.043 1.168 1.6 1.168 1.02 0 2.067-.282 2.232-2.423a6.2 6.2 0 0 0-1.528-.161"/></svg></a></li>
-            <li><a href="https://www.instagram.com/marlonred.rar/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (abre em nova aba)" title="Instagram"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/></svg></a></li>
-          </ul>
-        </div>
-
-        <div class="summary">
-          <h2>Resumo profissional</h2>
-          <p>Sou Tecnólogo em Análise e Desenvolvimento de Sistemas e Técnico em Informática. Tenho experiência prática em suporte técnico, manutenção de hardware e redes e desenvolvimento Java com banco de dados PostgreSQL.</p>
-          <p>Já atendi usuários, resolvi incidentes e corrigi bugs em um sistema voltado à segurança industrial.</p>
-          <p class="objective"><strong>Busco estágio ou vaga júnior</strong> em análise de sistemas, suporte ou infraestrutura de TI.</p>
-          <a class="button" href="https://www.linkedin.com/in/marlon-rodrigues-b34a77180/" target="_blank" rel="noopener noreferrer">Falar comigo no LinkedIn<span class="visually-hidden"> (abre em nova aba)</span></a>
-
-          <h3 class="highlights-title">Formação em destaque</h3>
-          <ul class="education-highlights">
-            <li><strong>Tecnólogo em Análise e Desenvolvimento de Sistemas</strong><span>UniCesumar</span><span>2022–2025</span></li>
-            <li><strong>Técnico em Informática</strong><span>ETEC, Centro Paula Souza</span><span>2017–2018</span></li>
+            <li><a href="https://www.linkedin.com/in/marlon-rodrigues-b34a77180/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (abre em nova aba)" title="LinkedIn"><svg viewBox="0 0 16 16" aria-hidden="true"><path id="icone-linkedin" d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg></a></li>
+            <li><a href="https://www.threads.com/@marlonred.rar" target="_blank" rel="noopener noreferrer" aria-label="Threads (abre em nova aba)" title="Threads"><svg viewBox="0 0 16 16" aria-hidden="true"><path id="icone-threads" d="M6.321 6.016c-.27-.18-1.166-.802-1.166-.802.756-1.081 1.753-1.502 3.132-1.502.975 0 1.803.327 2.394.948s.928 1.509 1.005 2.644q.492.207.905.484c1.109.745 1.719 1.86 1.719 3.137 0 2.716-2.226 5.075-6.256 5.075C4.594 16 1 13.987 1 7.994 1 2.034 4.482 0 8.044 0 9.69 0 13.55.243 15 5.036l-1.36.353C12.516 1.974 10.163 1.43 8.006 1.43c-3.565 0-5.582 2.171-5.582 6.79 0 4.143 2.254 6.343 5.63 6.343 2.777 0 4.847-1.443 4.847-3.556 0-1.438-1.208-2.127-1.27-2.127-.236 1.234-.868 3.31-3.644 3.31-1.618 0-3.013-1.118-3.013-2.582 0-2.09 1.984-2.847 3.55-2.847.586 0 1.294.04 1.663.114 0-.637-.54-1.728-1.9-1.728-1.25 0-1.566.405-1.967.868ZM8.716 8.19c-2.04 0-2.304.87-2.304 1.416 0 .878 1.043 1.168 1.6 1.168 1.02 0 2.067-.282 2.232-2.423a6.2 6.2 0 0 0-1.528-.161"/></svg></a></li>
+            <li><a href="https://www.instagram.com/marlonred.rar/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (abre em nova aba)" title="Instagram"><svg viewBox="0 0 16 16" aria-hidden="true"><path id="icone-instagram" d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/></svg></a></li>
           </ul>
         </div>
       </div>
+
+      <div class="window summary">
+        <h2>Resumo profissional</h2>
+        <p class="objective">Busco estágio ou vaga júnior em análise de sistemas, suporte ou infraestrutura de TI.</p>
+        <p>Sou Tecnólogo em Análise e Desenvolvimento de Sistemas e Técnico em Informática. Tenho experiência prática em suporte técnico, manutenção de hardware e redes e desenvolvimento Java com banco de dados PostgreSQL.</p>
+        <p>Já atendi usuários, resolvi incidentes e corrigi bugs em um sistema voltado à segurança industrial.</p>
+      </div>
+
+      <div class="window highlights">
+        <h2>Formação em destaque</h2>
+        <ul class="education-highlights">
+            <li><strong>Tecnólogo em Análise e Desenvolvimento de Sistemas</strong><span>UniCesumar</span><span>2022–2025</span></li>
+            <li><strong>Técnico em Informática</strong><span>ETEC, Centro Paula Souza</span><span>2017–2018</span></li>
+          </ul>
+      </div>
     </section>
 
-    <section class="section" id="experiencia" aria-labelledby="titulo-experiencia">
-      <h2 id="titulo-experiencia">Experiência</h2>
+    <section id="experiencia" aria-labelledby="titulo-experiencia">
+      <h2 class="section-title" id="titulo-experiencia">Experiência</h2>
       <ol class="timeline">
         <li class="job">
-          <p class="period">2023–2024</p>
-          <div>
+          <article class="window">
+            <div class="window-bar">
+              <p class="pill">2023–2024</p>
+              <p>Exiti Soluções Digitais</p>
+            </div>
             <h3>Desenvolvedor Java Full Stack Júnior</h3>
-            <p class="place">Exiti Soluções Digitais</p>
-            <p>Software de segurança para usinas e indústrias (sistema Atalayas).</p>
+            <p class="context">Software de segurança para usinas e indústrias (sistema Atalayas).</p>
             <ul>
               <li>Corrigi bugs e implementei melhorias no sistema Atalayas, desenvolvido em Java.</li>
               <li>Tratei e mantive dados cadastrais no banco de dados PostgreSQL.</li>
               <li>Prestei suporte técnico online e atendi clientes e usuários do sistema.</li>
               <li>Analisei e organizei dados em planilhas Excel e participei de reuniões técnicas com a equipe.</li>
             </ul>
-          </div>
+          </article>
         </li>
         <li class="job">
-          <p class="period">2023</p>
-          <div>
+          <article class="window">
+            <div class="window-bar">
+              <p class="pill">2023</p>
+              <p>UNESP, Campus de Ilha Solteira</p>
+            </div>
             <h3>Estagiário de Suporte Técnico em TI e Redes</h3>
-            <p class="place">UNESP, Campus de Ilha Solteira</p>
-            <p>Diretoria Técnica de Informática.</p>
+            <p class="context">Diretoria Técnica de Informática.</p>
             <ul>
               <li>Diagnostiquei e reparei hardware; montei e instalei computadores.</li>
               <li>Fiz manutenção e resolvi problemas na rede do campus.</li>
               <li>Atendi usuários com chamados e dúvidas de TI (help desk).</li>
             </ul>
-          </div>
+          </article>
         </li>
       </ol>
     </section>
 
-    <section class="section section-tinted" id="competencias" aria-labelledby="titulo-competencias">
-      <h2 id="titulo-competencias">Competências</h2>
+    <section class="window skills-window" id="competencias" aria-labelledby="titulo-competencias">
+      <h2 class="section-title" id="titulo-competencias">Competências</h2>
       <dl class="skills">
         <div><dt>Suporte e infraestrutura</dt><dd>Montagem e manutenção de computadores, diagnóstico e reparo de hardware, manutenção e resolução de problemas em redes, suporte remoto e presencial (help desk).</dd></div>
         <div><dt>Desenvolvimento</dt><dd>Java (full stack), desenvolvimento web, lógica de programação e correção de bugs.</dd></div>
@@ -114,29 +126,70 @@
       </dl>
     </section>
 
-    <section class="section" id="projetos" aria-labelledby="titulo-projetos">
-      <h2 id="titulo-projetos">Projetos acadêmicos</h2>
-      <div class="projects">
-        <article class="project">
-          <h3>Automação de irrigação</h3>
-          <p>Projeto com Arduino Uno.</p>
-          <p class="project-type">TCC do Técnico em Informática</p>
+    <section id="projetos" aria-labelledby="titulo-projetos">
+      <h2 class="section-title" id="titulo-projetos">Projetos</h2>
+      <div class="sites">
+        <article class="window site-card featured-site">
+          <div class="site-preview"><img src="previa-tinta.webp" alt="Página inicial do projeto Tinta sobre Água" width="1200" height="750" loading="lazy"></div>
+          <div class="site-info">
+            <h3><a class="site-link" href="https://marlonred.github.io/tinta-sobre-agua/" target="_blank" rel="noopener noreferrer">Tinta sobre Água<span class="visually-hidden"> (abre em nova aba)</span></a></h3>
+            <p>Experimento interativo inspirado na marmorização: pingue tinta na água e arraste uma lente de vidro que distorce as cores e até o título da página.</p>
+            <p class="tech">HTML, CSS, JavaScript e GLSL, com WebGL2</p>
+            <div class="site-actions">
+              <span class="pill open-site" aria-hidden="true">Abrir projeto</span>
+              <a class="code-link" href="https://github.com/marlonred/tinta-sobre-agua" target="_blank" rel="noopener noreferrer">Ver código<span class="visually-hidden"> de Tinta sobre Água no GitHub (abre em nova aba)</span></a>
+            </div>
+          </div>
         </article>
-        <article class="project">
-          <h3>Conexão Superior</h3>
-          <p>Projeto de inclusão digital, inclusive para idosos.</p>
-          <p class="project-type">Projeto de extensão em ADS</p>
+        <article class="window site-card">
+          <div class="site-preview"><img src="previa-epic7.webp" alt="Página inicial do projeto Epic 7 GvG Meta" width="1200" height="750" loading="lazy"></div>
+          <div class="site-info">
+            <h3><a class="site-link" href="https://marlonred.github.io/epic7-meta/" target="_blank" rel="noopener noreferrer">Epic 7 GvG Meta<span class="visually-hidden"> (abre em nova aba)</span></a></h3>
+            <p>Fan app para a Guerra de Guildas de Epic Seven: reconhece a defesa inimiga pelo print e mostra os ataques que mais vencem.</p>
+            <p class="tech">HTML, JavaScript e PowerShell</p>
+            <div class="site-actions">
+              <span class="pill open-site" aria-hidden="true">Abrir projeto</span>
+              <a class="code-link" href="https://github.com/marlonred/epic7-meta" target="_blank" rel="noopener noreferrer">Ver código<span class="visually-hidden"> de Epic 7 GvG Meta no GitHub (abre em nova aba)</span></a>
+            </div>
+          </div>
         </article>
-        <article class="project">
-          <h3>Desmistificando a Inteligência Artificial</h3>
-          <p class="project-type">Projeto de extensão em ADS</p>
+        <article class="window site-card">
+          <div class="site-preview"><img src="previa-star-rail.webp" alt="Página inicial do projeto Star Rail Meta" width="1200" height="750" loading="lazy"></div>
+          <div class="site-info">
+            <h3><a class="site-link" href="https://marlonred.github.io/star-rail-meta/" target="_blank" rel="noopener noreferrer">Star Rail Meta<span class="visually-hidden"> (abre em nova aba)</span></a></h3>
+            <p>Fan app de Honkai: Star Rail com tier list, builds e times do meta. Os dados são atualizados uma vez por dia.</p>
+            <p class="tech">HTML, JavaScript e PowerShell</p>
+            <div class="site-actions">
+              <span class="pill open-site" aria-hidden="true">Abrir projeto</span>
+              <a class="code-link" href="https://github.com/marlonred/star-rail-meta" target="_blank" rel="noopener noreferrer">Ver código<span class="visually-hidden"> de Star Rail Meta no GitHub (abre em nova aba)</span></a>
+            </div>
+          </div>
         </article>
+      </div>
+
+      <div class="window academic">
+        <h3>Projetos acadêmicos</h3>
+        <ul class="records">
+          <li>
+            <div><h4>Automação de irrigação</h4><p>Projeto com Arduino Uno.</p></div>
+            <p class="period">TCC do Técnico em Informática</p>
+          </li>
+          <li>
+            <div><h4>Conexão Superior</h4><p>Projeto de inclusão digital, inclusive para idosos.</p></div>
+            <p class="period">Projeto de extensão em ADS</p>
+          </li>
+          <li>
+            <div><h4>Desmistificando a Inteligência Artificial</h4></div>
+            <p class="period">Projeto de extensão em ADS</p>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section class="section" id="formacao" aria-labelledby="titulo-formacao">
-      <h2 id="titulo-formacao">Formação</h2>
-      <ul class="records">
+    <div class="study">
+      <section class="window" id="formacao" aria-labelledby="titulo-formacao">
+        <h2 class="section-title" id="titulo-formacao">Formação</h2>
+        <ul class="records">
         <li>
           <div><h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3><p>UniCesumar</p><p class="award">Aluno destaque 3 vezes em 2023</p></div>
           <p class="period">2022–2025</p>
@@ -150,30 +203,34 @@
           <p class="period">Cursando o 1º ano</p>
         </li>
       </ul>
-    </section>
+      </section>
 
-    <section class="section" id="certificados" aria-labelledby="titulo-certificados">
-      <h2 id="titulo-certificados">Certificados e cursos</h2>
-      <div class="featured-certificate">
-        <h3>Google Cloud Computing Foundations</h3>
-        <p>Google, 2025</p>
-      </div>
-      <ul class="courses">
+      <section class="window" id="certificados" aria-labelledby="titulo-certificados">
+        <h2 class="section-title" id="titulo-certificados">Certificados e cursos</h2>
+        <div class="featured-certificate">
+          <h3>Google Cloud Computing Foundations</h3>
+          <p>Google, 2025</p>
+        </div>
+        <ul class="courses">
         <li><strong>MySQL do Básico ao Avançado</strong><span>Udemy</span></li>
         <li><strong>Desenvolvimento Web</strong><span>Udemy</span></li>
         <li><strong>SAP MM – Básico</strong></li>
       </ul>
-    </section>
+      </section>
+    </div>
 
-    <section class="contact" id="contato" aria-labelledby="titulo-contato">
-      <div class="contact-inner">
+    <section class="window art contact" id="contato" aria-labelledby="titulo-contato">
+      <div>
         <h2 id="titulo-contato">Vamos conversar?</h2>
         <p>Tem uma oportunidade em análise de sistemas, suporte ou infraestrutura de TI? Fale comigo pelo LinkedIn.</p>
-        <div class="contact-links">
-          <a class="button button-light" href="https://www.linkedin.com/in/marlon-rodrigues-b34a77180/" target="_blank" rel="noopener noreferrer">Falar comigo no LinkedIn<span class="visually-hidden"> (abre em nova aba)</span></a>
-          <a class="contact-link" href="https://www.threads.com/@marlonred.rar" target="_blank" rel="noopener noreferrer">Ver meu Threads<span class="visually-hidden"> (abre em nova aba)</span></a>
-          <a class="contact-link" href="https://www.instagram.com/marlonred.rar/" target="_blank" rel="noopener noreferrer">Ver meu Instagram<span class="visually-hidden"> (abre em nova aba)</span></a>
-        </div>
+      </div>
+      <div class="capsule">
+        <a class="button" href="https://www.linkedin.com/in/marlon-rodrigues-b34a77180/" target="_blank" rel="noopener noreferrer">Falar comigo no LinkedIn<span class="visually-hidden"> (abre em nova aba)</span></a>
+        <ul class="social-links" aria-label="Redes sociais para contato">
+            <li><a href="https://www.linkedin.com/in/marlon-rodrigues-b34a77180/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (abre em nova aba)" title="LinkedIn"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#icone-linkedin"/></svg></a></li>
+            <li><a href="https://www.threads.com/@marlonred.rar" target="_blank" rel="noopener noreferrer" aria-label="Threads (abre em nova aba)" title="Threads"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#icone-threads"/></svg></a></li>
+            <li><a href="https://www.instagram.com/marlonred.rar/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (abre em nova aba)" title="Instagram"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#icone-instagram"/></svg></a></li>
+          </ul>
       </div>
     </section>
   </main>

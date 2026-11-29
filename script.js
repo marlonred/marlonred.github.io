@@ -1,6 +1,7 @@
 (() => {
   const STORAGE_KEY = 'portfolio-theme';
   const THEMES = ['light', 'dark'];
+  const DEFAULT_THEME = 'dark';
   const root = document.documentElement;
 
   function readSavedTheme() {
@@ -8,7 +9,7 @@
       const savedTheme = window.localStorage.getItem(STORAGE_KEY);
       return THEMES.includes(savedTheme) ? savedTheme : null;
     } catch {
-      // Sem acesso ao armazenamento, a página usa o tema do sistema.
+      // Sem acesso ao armazenamento, a página usa o tema padrão.
       return null;
     }
   }
@@ -19,10 +20,6 @@
     } catch {
       // Sem acesso ao armazenamento, a escolha vale só durante esta visita.
     }
-  }
-
-  function getSystemTheme() {
-    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
   }
 
   function setupThemeToggle() {
@@ -64,7 +61,7 @@
 
   // O script roda no <head> para definir o tema antes de a página aparecer.
   root.classList.add('js');
-  root.dataset.theme = readSavedTheme() ?? getSystemTheme();
+  root.dataset.theme = readSavedTheme() ?? DEFAULT_THEME;
 
   document.addEventListener('DOMContentLoaded', () => {
     setupThemeToggle();
