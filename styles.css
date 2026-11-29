@@ -175,6 +175,20 @@ main > * + * { margin-top: var(--section-space); }
 .social-links a:hover { background: var(--button); color: var(--button-text); }
 .social-links svg { width: 1.35rem; height: 1.35rem; fill: currentColor; }
 
+.resume-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 3rem;
+  padding: 0.5rem 1.25rem;
+  border: 1px solid var(--pill-line);
+  border-radius: 2rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+.resume-link svg { width: 1.35rem; height: 1.35rem; fill: currentColor; }
+.resume-link:hover { background: var(--button); color: var(--button-text); }
+
 /* Cabeçalho */
 .site-header {
   position: sticky;
@@ -401,7 +415,8 @@ h1 { font-size: clamp(3rem, 0.8rem + 7.6vw, 7.25rem); line-height: 0.92; letter-
   }
   .avatar { grid-row: 1; width: min(13rem, 70%); box-shadow: none; }
   .capsule { flex-direction: column; border-radius: 2rem; }
-  .capsule .button { width: 100%; }
+  .capsule .button, .resume-link { width: 100%; }
+  .resume-link { justify-content: center; }
   .records li { flex-direction: column; gap: 0.4rem; }
 }
 
@@ -429,7 +444,7 @@ h1 { font-size: clamp(3rem, 0.8rem + 7.6vw, 7.25rem); line-height: 0.92; letter-
 @media print {
   :root, :root[data-theme], .art { color-scheme: light; }
   html, body::before, .window, .capsule, .art .pill { background: none !important; }
-  .site-header, .skip-link, .site-footer, .button, .hero .social-links, .social-links svg, .open-site, .window::before { display: none; }
+  .site-header, .skip-link, .site-footer, .button, .resume-link, .hero .social-links, .social-links svg, .open-site, .window::before { display: none; }
   .window { padding: 1rem 0; box-shadow: none; }
   .hero, .contact { min-height: 0; }
   .avatar { width: 8rem; }
