@@ -264,6 +264,7 @@ main > * + * { margin-top: var(--section-space); }
 }
 h1 { font-size: clamp(3rem, 0.8rem + 7.6vw, 7.25rem); line-height: 0.92; letter-spacing: -0.06em; }
 .role { max-width: 31rem; margin-top: 1.75rem; font-size: clamp(1.15rem, 1rem + 0.6vw, 1.5rem); line-height: 1.35; }
+.hero .capsule { align-self: flex-start; }
 .avatar {
   display: block;
   width: 100%;
