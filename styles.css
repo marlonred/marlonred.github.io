@@ -289,15 +289,6 @@ h1 { font-size: clamp(3rem, 0.8rem + 7.6vw, 7.25rem); line-height: 0.92; letter-
 .education-highlights strong { display: block; font-size: 1.15rem; font-weight: 500; line-height: 1.3; }
 .education-highlights span, .courses span { display: block; margin-top: 0.25rem; color: var(--muted); }
 
-/* Experiência */
-.timeline { display: grid; grid-template-columns: 7fr 5fr; gap: var(--gap); margin-top: 2rem; }
-.job .window { height: 100%; }
-.job h3 { margin-top: clamp(2.5rem, 6vw, 5rem); }
-.context { margin-top: 0.75rem; color: var(--muted); }
-.job ul { margin-top: 1.5rem; padding-left: 1.2rem; list-style: disc; }
-.job li + li { margin-top: 0.5rem; }
-.job ul li::marker { color: var(--accent); }
-
 /* Competências */
 .skills-window { display: grid; grid-template-columns: 5fr 7fr; gap: 2rem; }
 .skills { margin: 0; }
@@ -408,7 +399,7 @@ h1 { font-size: clamp(3rem, 0.8rem + 7.6vw, 7.25rem); line-height: 0.92; letter-
 }
 
 @media (max-width: 48rem) {
-  .about, .timeline, .skills-window, .sites, .featured-site, .study, .hero-body { grid-template-columns: minmax(0, 1fr); }
+  .about, .skills-window, .sites, .featured-site, .study, .hero-body { grid-template-columns: minmax(0, 1fr); }
   .hero { min-height: 0; }
   .hero, .contact {
     background-image: linear-gradient(rgb(12 4 7 / 45%), rgb(12 4 7 / 66%) 45%), url("arte-vidro.webp");
@@ -454,5 +445,5 @@ h1 { font-size: clamp(3rem, 0.8rem + 7.6vw, 7.25rem); line-height: 0.92; letter-
   .contact .social-links a { width: auto; height: auto; }
   .contact .social-links a::after { content: attr(href); }
   .site-preview { max-width: 18rem; }
-  .job, .site-card, .records li { break-inside: avoid; }
+  .site-card, .records li { break-inside: avoid; }
 }
