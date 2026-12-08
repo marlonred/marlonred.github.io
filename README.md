@@ -12,14 +12,8 @@ Para ver no computador, sirva a pasta (por exemplo, `python -m http.server`) e a
 
 ## Publicar
 
-Hoje o site sai pelo GitHub Pages, em `marlonred.github.io`, a cada push no `main`.
+O site mora no Cloudflare Pages, em `marlonred.pages.dev`. O Cloudflare publica sozinho a cada push no `main`, e cada pull request ganha um endereço de prévia. Configuração do projeto no Cloudflare: framework **None**, sem build command, output directory `/`.
 
-### Cloudflare Pages
+O endereço antigo, `marlonred.github.io`, continua no GitHub Pages só para redirecionar: o workflow `.github/workflows/deploy.yml` roda `tools/build-redirect.mjs`, que troca a página inicial por um redirecionamento para o Cloudflare (levando junto `?busca` e `#âncora`) e mantém os arquivos, como o currículo e as prévias, para links antigos não quebrarem. Para isso, em **Settings → Pages**, o **Source** precisa estar em **GitHub Actions**.
 
-Para publicar também no Cloudflare, como o Prismana BR, ligue o projeto uma vez:
-
-1. Em dash.cloudflare.com, abra **Workers & Pages → Create → Pages → Connect to Git** e escolha `marlonred/marlonred.github.io`.
-2. Nome do projeto: `marlonred` (o endereço fica `marlonred.pages.dev`). Framework preset: **None**. Build command: vazio. Output directory: `/`.
-3. **Save and Deploy**.
-
-Depois disso, cada push no `main` publica no Cloudflare, e cada pull request ganha um endereço de prévia.
+Os outros projetos (`marlonred.github.io/epic7-meta/` e os demais) são publicados pelos próprios repositórios e não mudam.

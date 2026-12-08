@@ -1,0 +1,42 @@
+# O portfólio mora no Cloudflare Pages (marlonred.pages.dev, publicado pelo próprio Cloudflare a cada push).
+# Este workflow mantém o endereço antigo do GitHub Pages servindo só uma página que redireciona para lá,
+# mais os arquivos (currículo, prévias), para links antigos continuarem funcionando.
+# Requer Settings → Pages → Source: "GitHub Actions".
+name: Redirecionar GitHub Pages para o Cloudflare
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node tools/build-redirect.mjs dist-redirect https://marlonred.pages.dev
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist-redirect
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
