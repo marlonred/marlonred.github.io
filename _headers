@@ -1,0 +1,12 @@
+# Cabeçalhos do Cloudflare Pages (o GitHub Pages ignora este arquivo).
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/*.webp
+  Cache-Control: public, max-age=604800
+
+/InterTight.woff2
+  Cache-Control: public, max-age=31536000, immutable
