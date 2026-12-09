@@ -31,6 +31,7 @@ const redirectPage = `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marlon Rodrigues mudou de endereço</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="${url}">
 <meta http-equiv="refresh" content="0; url=${url}">
